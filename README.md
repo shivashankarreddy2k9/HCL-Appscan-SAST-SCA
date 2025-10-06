@@ -1,0 +1,1 @@
+# SAST-SCA-automation-for-HCL-app-scan
